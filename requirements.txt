@@ -1,0 +1,12 @@
+earthengine-api
+notebook
+numpy
+rasterio
+albumentations
+os
+ee
+torch
+torchvision
+math
+matplotlib
+shutil
